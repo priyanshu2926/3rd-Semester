@@ -1,0 +1,91 @@
+body {
+        margin: 0px;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: rgb(246, 242, 242);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .Container {
+        height: 400px;
+        width: 550px;
+        background-color: white;
+        border-radius: 20px;
+        box-shadow: 5px 5px 20px rgb(193, 192, 192);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .header {
+        height: 100px;
+        width: 550px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .login {
+        height: 450px;
+        width: 550px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+    }
+
+    #name {
+        padding: 10px;
+        width: 300px;
+        margin: 3px;
+        border: 1px solid grey;
+        border-radius: 4px;
+    }
+
+    #roll {
+        padding: 10px;
+        width: 300px;
+        margin: 3px;
+        border: 1px solid grey;
+        border-radius: 4px;
+    }
+
+
+    #start {
+        border-radius: 7px;
+        border: none;
+        padding: 15px;
+        margin-top: 80px;
+        font-weight: 500;
+        font-size: medium;
+        font-family: 'Times New Roman', Times, serif;
+    }
+
+    #start:hover{
+        background-color: rgb(158, 158, 158);
+        color: white;
+        cursor: pointer;
+    }
+
+    .sect {
+        height: 10px;
+        width: 300px;
+        display: flex;
+        justify-content: space-between;
+
+    }
+
+    .sect input {
+        width: 20px;
+        height: 20px;
+    }
+

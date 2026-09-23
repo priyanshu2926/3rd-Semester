@@ -1,0 +1,129 @@
+
+body {
+        margin: 0px;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: rgb(246, 242, 242);
+        font-family: 'Roboto', sans-serif;
+        color: rgb(44, 44, 44);
+    }
+.Container {
+        height: 550px;
+        width: 850px;
+        background-color: white;
+        border-radius: 20px;
+        box-shadow: 5px 5px 20px rgb(193, 192, 192);
+        display: flex;
+        flex-direction: column;
+    }
+
+.ques{
+    height: 250px;
+    width: 850px;
+    display: flex;
+}
+
+.ques h1{
+    margin: 30px;
+    width: 750px;
+    color: #17251C; 
+
+}
+.ans{
+    height: 300px;
+    width: 850px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    justify-items: center;
+    align-content: center; 
+    
+}
+
+.op{
+    height: 120px;
+    width: 350px;
+    border: 2px lightgray solid;
+    box-shadow: 5px 5px 10px rgb(193, 192, 192);
+    border-radius: 10px;
+    display: flex;
+    align-items:self-start;
+}
+
+.op h2{
+    margin: 15px 0px 0px 15px;
+    font-size: 25px;
+    color: #334155; 
+    
+}
+
+.op h2:first-child {
+    color: #06B6D4;  
+}
+
+.op:hover{
+    background-color: lightgray;
+    border: 2px rgb(160, 160, 160) solid;
+    opacity: 0.9;
+    cursor: pointer;
+}
+
+.correct{
+    height: 120px;
+    width: 350px;
+    border: 2px lightgray solid;
+    box-shadow: 5px 5px 10px rgb(193, 192, 192);
+    border-radius: 10px;
+    background-color: rgb(2, 195, 2);
+    color: white;
+    display: flex;
+    align-items:self-start;
+}
+
+.correct h2{
+    margin: 15px 0px 0px 15px;
+    font-size: 25px;
+}
+
+.wrong{
+    height: 120px;
+    width: 350px;
+    border: 2px lightgray solid;
+    box-shadow: 5px 5px 10px rgb(193, 192, 192);
+    border-radius: 10px;
+    background-color: red;
+    color: white;
+    display: flex;
+    align-items:self-start;
+}
+
+
+.wrong h2{
+    margin: 15px 0px 0px 15px;
+    font-size: 25px;
+}
+
+.nextbtn{
+    width: 100px;
+    display: flex;
+    justify-content:end;
+    align-items:self-start
+}
+#nextq{
+    display: none;
+    border: none;
+    background-color: rgb(205, 205, 205);
+    color: white;
+    margin: 20px;
+    padding: 14px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 15px;
+}
+#nextq:hover{
+    background-color: gray;
+    cursor: pointer;
+}
+

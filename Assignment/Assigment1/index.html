@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="Container">
+        <div class="header">
+            <h1>Quiz Portal</h1>
+        </div>
+        <div class="login">
+            <form id="FORM">
+
+                <input type="text" id="name" class="name" placeholder="Username" required>
+                <br>
+
+                <input type="number" id="roll" required placeholder="Roll Number">
+                <br>
+
+                <div class="sect">
+
+                    <input type="radio" name="sec" value="A" required> A
+                    <input type="radio" name="sec" value="B"> B
+                    <input type="radio" name="sec" value="C"> C
+
+                </div>
+                <br>
+                <div class="Start">
+                    <button type="submit" id="start">Start Quiz</button>
+                </div>
+
+
+            </form>
+        </div>
+
+    </div>
+
+    <script>
+        document.getElementById("FORM").addEventListener("submit", function (event) {
+            event.preventDefault();
+            window.location.href = "quiz.html";
+        });
+    </script>
+</body>
+
+</html>
