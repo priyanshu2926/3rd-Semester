@@ -1,0 +1,906 @@
+:root {
+  color-scheme: light;
+  --line: #dbd0c2;
+}
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+main {
+  width: 100%;
+  flex: 1;
+}
+header {
+  gap: clamp(18px, 2vw, 40px);
+}
+header nav {
+  gap: clamp(10px, 1.45vw, 28px);
+}
+.headericons > a,
+.monthNav button,
+.letterButtons button,
+.fieldBox button {
+  display: inline-grid;
+  place-items: center;
+}
+.headericons {
+  gap: 18px;
+  margin-left: 6px;
+}
+.bellIcon {
+  position: relative;
+}
+.bellIcon b {
+  position: absolute;
+  left: 12px;
+  top: -8px;
+  font-size: 11px;
+  line-height: 18px;
+  min-width: 18px;
+  padding: 0 3px;
+  border-radius: 18px;
+  text-align: center;
+  background: var(--accent);
+  font-weight: 800;
+}
+.signIn,
+.avatar {
+  background: var(--primary);
+  color: white;
+  white-space: nowrap;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 10px 15px;
+}
+.avatar {
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+}
+footer button {
+  padding: 0;
+}
+footer a:hover,
+footer button:hover,
+.alternative a:hover,
+.textLink:hover {
+  text-decoration: underline;
+}
+footer span {
+  font-weight: 800;
+  color: var(--primary);
+}
+.inner {
+  width: min(1380px, 96%);
+  margin: 0 auto 3rem;
+}
+.pageTop,
+.calBar,
+.switch,
+.textLink,
+.scope,
+.monthNav,
+.itinerary p,
+.miniLink,
+.letterButtons,
+.remember,
+.fieldBox,
+.profileMenu a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.pageTop {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: clamp(18px, 3vw, 50px) 0 32px;
+}
+.pageTop h1,
+.authBody h1 {
+  font: 800 clamp(43px, 5vw, 80px)/1.08 var(--serif);
+  letter-spacing: -0.055em;
+}
+.pageTop em {
+  color: var(--primary);
+}
+.pageTop h1 em {
+  background: linear-gradient(
+    transparent 71%,
+    var(--accent) 71%,
+    var(--accent) 94%,
+    transparent 94%
+  );
+}
+.switch {
+  border: 1px solid #bcae9f;
+  padding: 4px;
+  gap: 4px;
+  border-radius: 12px;
+  background: var(--surface);
+}
+.switch button,
+.scope button,
+.mailTabs button,
+.textLink,
+.monthNav button,
+.miniLink {
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 8px;
+}
+.switch button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+}
+.switch button[aria-pressed="true"],
+.mailTabs button[aria-pressed="true"] {
+  background: var(--primary);
+  color: white;
+}
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #98640e;
+  outline-offset: 3px;
+}
+.switch button:hover:not([aria-pressed="true"]),
+.scope button:hover,
+.monthNav button:hover,
+.mailTabs button:hover:not([aria-pressed="true"]),
+.letterButtons button:hover {
+  background: #f3e5d2;
+}
+.textLink {
+  padding: 0;
+  color: var(--primary);
+  width: fit-content;
+}
+.plan,
+.inboxGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 2.18fr) minmax(310px, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+.plan.agenda {
+  grid-template-columns: 1fr;
+}
+.mini,
+.board,
+.itinerary,
+.letters,
+.profileMenu,
+.accountPage {
+  background: var(--surface);
+}
+.mini {
+  padding: 16px 18px 10px;
+}
+.mini h2 {
+  font-size: clamp(20px, 1.8vw, 30px);
+}
+.monthNav {
+  gap: 5px;
+}
+.monthNav button,
+.letterButtons button {
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--line);
+  background: transparent;
+}
+.mini .monthNav button {
+  width: 26px;
+  height: 28px;
+  border: 0;
+}
+.monthNav .backToday {
+  width: auto;
+  padding: 0 14px;
+  margin-right: 6px;
+}
+.monthGrid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+.monthGrid small {
+  text-align: center;
+  color: #675e55;
+  padding: 9px 0;
+  font-weight: 700;
+}
+.monthGrid button {
+  border-radius: 6px;
+  font-size: 13px;
+  padding: 5px 0;
+  position: relative;
+}
+.monthGrid button:hover {
+  background: #f6ebdb;
+}
+.monthGrid .outside {
+  color: #948c81;
+}
+.mini .hasDate {
+  background: var(--accent);
+  font-weight: 800;
+}
+.mini .monthGrid {
+  gap: 2px;
+  margin-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.mini .monthGrid button[aria-pressed="true"],
+.board .monthGrid button[aria-pressed="true"] > span {
+  color: white;
+  background: var(--primary);
+}
+.miniLink {
+  justify-content: space-between;
+  margin-top: 10px;
+  border-top: 1px solid var(--line);
+  padding: 10px 0 3px;
+  color: var(--primary);
+  font-size: 13px;
+}
+.board {
+  padding: 24px;
+}
+.calBar h2 {
+  font-size: clamp(26px, 2.8vw, 42px);
+}
+.scope {
+  margin: 20px 0 12px;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.agenda .scope {
+  margin-bottom: 0;
+}
+.scope button {
+  padding: 7px 12px;
+  border: 1px solid var(--line);
+  font-size: 13px;
+}
+.scope [aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.scope small {
+  margin-left: auto;
+}
+.board .monthGrid {
+  border-left: 1px solid var(--line);
+  border-top: 1px solid var(--line);
+}
+.board .monthGrid small,
+.board .monthGrid button {
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.board .monthGrid small {
+  background: var(--bg);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.board .monthGrid button {
+  padding: 7px 5px;
+  min-height: clamp(98px, 7.5vw, 130px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  font-size: 14px;
+  border-radius: 0;
+}
+.board .monthGrid button > span {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  height: 26px;
+  width: 26px;
+  font-weight: 600;
+}
+.today span {
+  box-shadow: 0 0 0 1.5px var(--primary);
+  border-radius: 50%;
+  padding: 2px;
+}
+.board .monthGrid button[aria-pressed="true"] {
+  background: #fff1b9;
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+.chip {
+  width: 100%;
+  padding: 4px 5px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  font-style: normal;
+  border-radius: 4px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  color: #3b172e;
+}
+.tone0 {
+  background: #f6cdda;
+}
+.tone1 {
+  background: #dfcded;
+}
+.tone2 {
+  background: #cde3d9;
+}
+.tone3 {
+  background: #ffdc89;
+}
+.itinerary {
+  padding: 0;
+}
+.itinerary > .between {
+  padding: 20px;
+  background: var(--primary);
+  color: white;
+}
+.itinerary > .between small {
+  white-space: nowrap;
+  color: var(--accent);
+}
+.itinerary h2 {
+  font-size: clamp(24px, 2vw, 32px);
+}
+.itinerary article {
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.itinerary article:last-child,
+.letters article:last-child {
+  border-bottom: 0;
+}
+.itinerary article img {
+  display: block;
+  width: 100%;
+  height: 132px;
+  object-fit: cover;
+  border-radius: 9px;
+  margin-bottom: 13px;
+}
+.itinerary article h3,
+.letterText h3,
+.nothing h3 {
+  font: 700 24px/1.2 var(--serif);
+  letter-spacing: -0.035em;
+  margin: 6px 0 10px;
+}
+.itinerary article small,
+.letterText small {
+  color: var(--primary);
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+}
+.itinerary article p {
+  font-size: 14px;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.itinerary article .textLink {
+  margin-top: 14px;
+  font-size: 13px;
+}
+.agenda article,
+.agenda article > a {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.agenda article {
+  justify-content: space-between;
+}
+.agenda article img {
+  height: 90px;
+  width: 145px;
+  margin: 0;
+}
+.agenda article .textLink {
+  flex-shrink: 0;
+  margin: 0;
+}
+.nothing {
+  padding: 55px 16px;
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  text-align: center;
+}
+.inbox {
+  max-width: 1150px;
+}
+.inboxGrid {
+  grid-template-columns: 260px 1fr;
+  gap: 24px;
+}
+.tally {
+  background: var(--accent);
+  color: var(--primary);
+  overflow-wrap: anywhere;
+}
+.tally h2 {
+  margin: 17px 0 5px;
+}
+.tally p {
+  font-size: 14px;
+}
+.mailTabs {
+  display: grid;
+  gap: 4px;
+  margin: 16px 0;
+}
+.mailTabs button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+  padding: 13px 16px;
+}
+.letters {
+  padding: 0;
+}
+.letters article {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  padding: 24px;
+  border-bottom: 1px solid var(--line);
+}
+.letters .unseen {
+  background: #fff5d9;
+}
+.letterText {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.letterText i {
+  display: inline-block;
+  border-radius: 50%;
+  background: var(--primary);
+  width: 8px;
+  height: 8px;
+  margin-right: 7px;
+}
+.letterText h3 {
+  font-size: 22px;
+  margin: 6px 0;
+}
+.letterText:hover h3,
+.itinerary a:hover h3 {
+  color: var(--primary);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+.letterText p {
+  font-size: 14px;
+  color: #645650;
+}
+.letterIcon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  background: var(--bg);
+  border-radius: 12px;
+}
+.unseen .letterIcon {
+  background: var(--accent);
+}
+.letterButtons {
+  gap: 4px;
+}
+.letterButtons button {
+  border: none;
+  border-radius: 7px;
+  color: var(--primary);
+}
+.accountPage {
+  display: grid;
+  grid-template-columns: 46% 54%;
+  max-width: 1100px;
+  margin: 2vw auto;
+  border: 1px solid #94887d;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.authArt {
+  background-position: center;
+  background-size: cover;
+  color: white;
+  padding: 38px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.authArt h2 {
+  font-size: clamp(50px, 6vw, 80px);
+  line-height: 0.98;
+  letter-spacing: -0.06em;
+}
+.authArt em {
+  display: inline-block;
+  color: var(--ink);
+  background: var(--accent);
+  transform: rotate(-4deg);
+  padding: 0 10px 10px;
+  margin-left: -7px;
+}
+.authArt p {
+  margin-top: 22px;
+}
+.authBody {
+  padding: clamp(26px, 3.25vw, 54px);
+  min-width: 0;
+}
+.authBody h1 {
+  font-size: clamp(40px, 4vw, 56px);
+  margin-bottom: 24px;
+}
+.authBody .switch button {
+  flex: 1;
+  padding: 11px 4px;
+}
+.authBody .subtle {
+  margin: 11px 0 24px;
+}
+.authBody form,
+.profileMenu {
+  display: grid;
+  gap: 16px;
+}
+.inputGroup {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+.inputGroup label,
+.remember,
+.alternative {
+  font-size: 14px;
+  font-weight: 600;
+}
+.fieldBox {
+  border: 1px solid #b6a999;
+  border-radius: 9px;
+  background: white;
+  padding: 0 13px;
+  color: #675b53;
+}
+.fieldBox:focus-within {
+  outline: 2px solid var(--primary);
+}
+.fieldBox input {
+  flex: 1;
+  width: 0;
+  border: none;
+  background: white;
+  padding: 13px 0;
+  outline: none;
+  font-size: 16px;
+}
+.fieldBox button {
+  padding: 3px;
+}
+.remember {
+  font-size: 13px;
+  cursor: pointer;
+}
+.remember input {
+  margin: 0;
+  accent-color: var(--primary);
+  width: 17px;
+  height: 17px;
+}
+.authBody [role="alert"] {
+  color: #982135;
+  font-size: 13px;
+}
+.authBody .btn {
+  width: 100%;
+  min-height: 46px;
+}
+.alternative {
+  text-align: center;
+  margin: 20px 0;
+}
+.alternative a {
+  color: var(--primary);
+  text-decoration: underline;
+}
+.localNote {
+  font-size: 12px;
+  text-align: center;
+  margin-top: 15px;
+  color: var(--muted);
+}
+.profileMenu {
+  background: var(--accent);
+  max-width: 550px;
+}
+.profileMenu a {
+  justify-content: space-between;
+  border-top: 1px solid #ba9719;
+}
+.toast {
+  z-index: 15;
+}
+.hero h1 {
+  font-size: min(6vw, 104px);
+}
+.adminnav,
+.eventrow {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1240px) {
+  .tagline {
+    display: none;
+  }
+}
+@media (max-width: 1150px) {
+  .hero h1 {
+    font-size: 8vw;
+  }
+  .mini h2 {
+    font-size: 25px;
+  }
+  .quick > div {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 960px) {
+  .plan {
+    grid-template-columns: 1fr;
+  }
+  .inboxGrid {
+    grid-template-columns: 1fr;
+  }
+  .mailTabs {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .tally {
+    display: none;
+  }
+  .mailTabs button {
+    padding: 9px 12px;
+  }
+  .authArt {
+    padding: 20px;
+  }
+  .accountPage {
+    grid-template-columns: 38% 62%;
+  }
+  header {
+    gap: 12px;
+    padding-inline: 2%;
+  }
+  .headericons {
+    gap: 13px;
+  }
+  header nav {
+    gap: 5px;
+  }
+  header nav a {
+    padding: 7px;
+  }
+}
+@media (max-width: 800px) {
+  header {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 12px 4%;
+  }
+  header nav {
+    order: 3;
+    width: 100%;
+    margin: 0;
+    font-size: 14px;
+    justify-content: space-between;
+  }
+  .accountPage {
+    display: block;
+    max-width: 530px;
+  }
+  .authArt {
+    display: none;
+  }
+  .hero h1 {
+    font-size: 8vw;
+  }
+}
+@media (max-width: 720px) {
+  .inner {
+    width: 100%;
+  }
+  .hero h1 {
+    font-size: clamp(60px, 18vw, 83px);
+  }
+  .quick > div {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .brand {
+    font-size: 30px;
+  }
+  .signIn {
+    padding: 8px 10px;
+  }
+  .headericons {
+    gap: 14px;
+  }
+  .pageTop {
+    gap: 18px;
+    margin: 10px 0 22px;
+  }
+  .pageTop h1 {
+    font-size: clamp(36px, 9vw, 54px);
+  }
+  .board {
+    padding: 14px 10px;
+  }
+  .board .monthGrid button {
+    align-items: center;
+    min-height: 55px;
+    gap: 3px;
+    flex-flow: row wrap;
+    align-content: flex-start;
+    justify-content: center;
+    padding: 5px 1px;
+  }
+  .board .monthGrid button span {
+    margin: 0 calc(50% - 13px);
+  }
+  .chip {
+    width: 7px;
+    height: 7px;
+    font-size: 0;
+    padding: 0;
+    background: var(--primary);
+  }
+  .board .monthGrid b {
+    font-size: 10px;
+  }
+  .scope button {
+    font-size: 12px;
+    padding: 7px;
+  }
+  .calBar {
+    gap: 3px;
+  }
+  .calBar h2 {
+    font-size: clamp(19px, 5vw, 30px);
+  }
+  .monthNav button {
+    width: 29px;
+    height: 32px;
+  }
+  .monthNav .backToday {
+    font-size: 12px;
+    padding: 0 8px;
+    margin: 0;
+  }
+  .itinerary article img {
+    height: 165px;
+  }
+  .agenda article,
+  .agenda article > a {
+    flex-direction: column;
+    align-items: start;
+    gap: 12px;
+    width: 100%;
+  }
+  .agenda article img {
+    height: 150px;
+    width: 100%;
+  }
+  .letters article {
+    padding: 17px 12px;
+    gap: 10px;
+  }
+  .letterIcon {
+    display: none;
+  }
+  .letterText h3 {
+    font-size: 20px;
+  }
+  .letterButtons {
+    flex-direction: column;
+  }
+  .mailTabs {
+    margin: 0 0 10px;
+    gap: 0;
+  }
+  .mailTabs button {
+    font-size: 12px;
+    padding: 9px 7px;
+    gap: 4px;
+  }
+  .authBody {
+    padding: 24px 16px;
+  }
+  .authBody .switch button {
+    font-size: 13px;
+    gap: 4px;
+  }
+  .authBody h1 {
+    font-size: 38px;
+  }
+  .eventrow {
+    flex-wrap: wrap;
+  }
+  .adminnav a {
+    font-size: 14px;
+  }
+  .form input,
+  .form select {
+    min-width: 0;
+    width: 100%;
+  }
+}
+@media (max-width: 380px) {
+  .headericons {
+    gap: 8px;
+  }
+  .rolePick svg {
+    display: none;
+  }
+  .brand {
+    font-size: 26px;
+  }
+  .monthNav {
+    gap: 2px;
+  }
+  .scope small {
+    display: none;
+  }
+  .quick > div {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.locked {
+  display: grid;
+  justify-items: start;
+  gap: 20px;
+  max-width: 680px;
+  margin: 60px auto;
+  background: var(--surface);
+}
+@media (min-width: 721px) {
+  .chip {
+    display: -webkit-box;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    line-height: 1.3;
+  }
+  .board .monthGrid button {
+    min-height: 104px;
+  }
+}
+@media (max-width: 430px) {
+  .scope small {
+    display: none;
+  }
+  .scope button {
+    padding: 6px;
+    font-size: 11px;
+  }
+  .scope {
+    gap: 4px;
+  }
+}
