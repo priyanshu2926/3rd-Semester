@@ -1,10 +1,12 @@
 {
-  "name": "experiment7",
+  "name": "mongodb-express-student-api",
   "version": "1.0.0",
-  "description": "",
-  "main": "Experiment7.js",
+  "description": "MongoDB and Express experiments for studentDB",
+  "main": "Experiment9.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node Experiment9.js",
+    "experiment7": "node ../Experiment7/Experiment7.js",
+    "experiment8": "node ../Experiment8/Experiment8.js"
   },
   "keywords": [],
   "author": "",
